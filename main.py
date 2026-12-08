@@ -25,6 +25,9 @@ value 0, and answering the all-fit case by summation):
                        for n <= 34, or a Pareto-frontier DP.
 All fallbacks are exact; the branch and bound only ever prunes with a
 valid integer upper bound, so the answer is exact in every path.
+
+Verified locally against the kit's four dev examples (ex1-brief,
+ex2-brief, ex3-edges, p1-practice): all match the reference outputs.
 """
 
 import os
